@@ -1,0 +1,1562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dempsey Cranes & Construction | Ravenshoe QLD</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:Arial,Helvetica,sans-serif;
+    background:#f5f5f3;
+    color:#202326;
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+/* ================= HEADER ================= */
+
+header{
+    background:#151515;
+    color:white;
+    position:sticky;
+    top:0;
+    z-index:1000;
+    border-bottom:4px solid #f5b400;
+}
+
+.navbar{
+    min-height:78px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:13px;
+}
+
+.logo-mark{
+    width:46px;
+    height:46px;
+    background:#f5b400;
+    color:#151515;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:24px;
+    font-weight:900;
+    border-radius:5px;
+}
+
+.logo h2{
+    font-size:19px;
+    line-height:1.1;
+}
+
+.logo span{
+    display:block;
+    color:#aaa;
+    font-size:10px;
+    letter-spacing:1.5px;
+    margin-top:4px;
+}
+
+nav{
+    display:flex;
+    align-items:center;
+    gap:26px;
+}
+
+nav a{
+    color:#ddd;
+    font-size:14px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#f5b400;
+}
+
+.call-btn{
+    background:#f5b400;
+    color:#151515;
+    padding:11px 18px;
+    border-radius:4px;
+}
+
+/* ================= HERO ================= */
+
+.hero{
+    min-height:650px;
+    display:flex;
+    align-items:center;
+    background:
+        linear-gradient(90deg,rgba(10,10,10,.95),rgba(10,10,10,.58)),
+        url("https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1800&q=85");
+    background-size:cover;
+    background-position:center;
+    color:white;
+}
+
+.hero-content{
+    max-width:760px;
+}
+
+.eyebrow{
+    display:inline-block;
+    color:#f5b400;
+    border-left:4px solid #f5b400;
+    padding-left:13px;
+    font-size:13px;
+    font-weight:bold;
+    letter-spacing:2px;
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:clamp(45px,6vw,76px);
+    line-height:1.02;
+    margin-bottom:25px;
+    text-transform:uppercase;
+}
+
+.hero h1 span{
+    color:#f5b400;
+}
+
+.hero p{
+    color:#ddd;
+    max-width:650px;
+    font-size:18px;
+    margin-bottom:32px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:14px;
+    flex-wrap:wrap;
+}
+
+.btn{
+    display:inline-block;
+    padding:14px 24px;
+    font-weight:bold;
+    border-radius:4px;
+    transition:.2s;
+}
+
+.btn-primary{
+    background:#f5b400;
+    color:#151515;
+}
+
+.btn-primary:hover{
+    background:#ffca35;
+    transform:translateY(-2px);
+}
+
+.btn-outline{
+    border:1px solid white;
+    color:white;
+}
+
+.btn-outline:hover{
+    background:white;
+    color:#151515;
+}
+
+/* ================= STATS ================= */
+
+.stats{
+    background:#f5b400;
+    color:#151515;
+}
+
+.stats-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+}
+
+.stat{
+    text-align:center;
+    padding:23px;
+    border-right:1px solid rgba(0,0,0,.15);
+}
+
+.stat:last-child{
+    border-right:0;
+}
+
+.stat strong{
+    display:block;
+    font-size:16px;
+}
+
+.stat small{
+    font-size:12px;
+}
+
+/* ================= COMMON ================= */
+
+section{
+    padding:90px 0;
+}
+
+.section-tag{
+    color:#a17600;
+    font-size:12px;
+    font-weight:bold;
+    letter-spacing:2px;
+    text-transform:uppercase;
+    margin-bottom:10px;
+}
+
+.section-title{
+    font-size:43px;
+    line-height:1.1;
+    margin-bottom:18px;
+}
+
+.section-text{
+    color:#687077;
+    max-width:680px;
+}
+
+/* ================= ABOUT ================= */
+
+.about{
+    background:white;
+}
+
+.about-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.about-image{
+    height:470px;
+    background:
+        linear-gradient(rgba(0,0,0,.1),rgba(0,0,0,.25)),
+        url("https://images.unsplash.com/photo-1541888946425-d81bb19240f5?auto=format&fit=crop&w=1100&q=85");
+    background-size:cover;
+    background-position:center;
+    border-radius:6px;
+    position:relative;
+}
+
+.image-label{
+    position:absolute;
+    bottom:0;
+    left:0;
+    background:#f5b400;
+    color:#151515;
+    padding:17px 25px;
+    font-weight:900;
+}
+
+.about-content p{
+    color:#687077;
+    margin-bottom:18px;
+}
+
+.points{
+    list-style:none;
+    margin-top:25px;
+}
+
+.points li{
+    margin:12px 0;
+    font-weight:bold;
+}
+
+.points li::before{
+    content:"✓";
+    color:#b17d00;
+    margin-right:10px;
+}
+
+/* ================= SERVICES ================= */
+
+.services{
+    background:#f0f1ef;
+}
+
+.service-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:30px;
+    margin-bottom:45px;
+}
+
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.service{
+    background:white;
+    padding:32px;
+    border-bottom:4px solid transparent;
+    transition:.25s;
+}
+
+.service:hover{
+    border-bottom-color:#f5b400;
+    transform:translateY(-5px);
+    box-shadow:0 15px 35px rgba(0,0,0,.08);
+}
+
+.service-icon{
+    width:55px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff3c8;
+    font-size:25px;
+    margin-bottom:22px;
+    border-radius:5px;
+}
+
+.service h3{
+    font-size:19px;
+    margin-bottom:9px;
+}
+
+.service p{
+    color:#70777c;
+    font-size:14px;
+}
+
+/* ================= DARK SECTION ================= */
+
+.dark-section{
+    background:#151515;
+    color:white;
+}
+
+.dark-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.dark-section .section-tag{
+    color:#f5b400;
+}
+
+.dark-section h2{
+    font-size:45px;
+    line-height:1.1;
+    margin-bottom:18px;
+}
+
+.dark-section p{
+    color:#bbb;
+    margin-bottom:25px;
+}
+
+.project-points{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:12px;
+}
+
+.project-point{
+    background:#202020;
+    border:1px solid #333;
+    padding:18px;
+}
+
+.project-point strong{
+    color:#f5b400;
+    display:block;
+    margin-bottom:4px;
+}
+
+/* ================= CTA ================= */
+
+.cta{
+    background:#f5b400;
+    color:#151515;
+    text-align:center;
+}
+
+.cta h2{
+    font-size:42px;
+    margin-bottom:10px;
+}
+
+.cta p{
+    max-width:650px;
+    margin:0 auto 25px;
+}
+
+.dark-btn{
+    display:inline-block;
+    background:#151515;
+    color:white;
+    padding:14px 25px;
+    border-radius:4px;
+    font-weight:bold;
+}
+
+/* ================= TECHNIZEN ================= */
+
+.technizen{
+    background:#fffaf0;
+}
+
+.promo{
+    background:white;
+    border:2px solid #e5ce87;
+    border-radius:20px;
+    padding:55px;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 15px 45px rgba(100,80,20,.08);
+}
+
+.ribbon{
+    position:absolute;
+    right:0;
+    top:0;
+    background:#f5b400;
+    padding:10px 24px;
+    border-radius:0 0 0 14px;
+    font-size:12px;
+    font-weight:900;
+}
+
+.promo h2{
+    font-size:44px;
+    line-height:1.1;
+    margin-bottom:10px;
+}
+
+.promo h2 span{
+    color:#ae7c00;
+}
+
+.promo-sub{
+    font-size:20px;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.promo > p{
+    max-width:800px;
+    color:#666;
+}
+
+.price{
+    display:inline-block;
+    margin:28px 0;
+    background:#fff4cf;
+    border:1px solid #ead27c;
+    padding:20px 30px;
+    border-radius:12px;
+}
+
+.price small{
+    display:block;
+    color:#6c5d25;
+    font-weight:bold;
+}
+
+.price-number{
+    font-size:39px;
+    font-weight:900;
+}
+
+.renewal{
+    color:#198754;
+    font-size:14px;
+    font-weight:bold;
+}
+
+.benefits{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:13px;
+    margin:20px 0 30px;
+}
+
+.benefit{
+    background:#fafafa;
+    border:1px solid #e8e8e8;
+    padding:17px;
+    border-radius:9px;
+    font-size:13px;
+}
+
+.benefit strong{
+    display:block;
+    margin-bottom:5px;
+}
+
+/* ================= CONTACT ================= */
+
+.contact{
+    background:white;
+}
+
+.contact-grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:45px;
+}
+
+.contact-card{
+    background:#f3f4f2;
+    padding:32px;
+    border-radius:8px;
+}
+
+.contact-row{
+    display:flex;
+    gap:14px;
+    margin:20px 0;
+}
+
+.contact-icon{
+    width:42px;
+    height:42px;
+    background:#fff0bd;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-shrink:0;
+    border-radius:5px;
+}
+
+.contact-row strong{
+    display:block;
+}
+
+.contact-row span{
+    color:#666f76;
+    font-size:14px;
+}
+
+.map{
+    width:100%;
+    min-height:420px;
+    border:0;
+    border-radius:8px;
+}
+
+form{
+    margin-top:25px;
+}
+
+input,
+textarea{
+    width:100%;
+    padding:14px;
+    border:1px solid #d6dadd;
+    margin-bottom:12px;
+    border-radius:5px;
+    font-family:inherit;
+}
+
+textarea{
+    min-height:120px;
+    resize:vertical;
+}
+
+form button{
+    border:0;
+    cursor:pointer;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#0c0c0c;
+    color:white;
+    padding-top:55px;
+}
+
+.footer-grid{
+    display:grid;
+    grid-template-columns:1.5fr 1fr 1fr;
+    gap:45px;
+    padding-bottom:45px;
+}
+
+.footer-brand p{
+    color:#969da1;
+    font-size:14px;
+    max-width:420px;
+    margin-top:12px;
+}
+
+footer h3{
+    margin-bottom:15px;
+}
+
+footer ul{
+    list-style:none;
+}
+
+footer li{
+    color:#9ba2a6;
+    font-size:14px;
+    margin:9px 0;
+}
+
+.footer-bottom{
+    border-top:1px solid #292929;
+    text-align:center;
+    padding:25px 15px;
+    color:#888;
+    font-size:13px;
+}
+
+.footer-bottom a{
+    color:#f5b400;
+    font-weight:bold;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    background:#25D366;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-size:25px;
+    z-index:2000;
+    box-shadow:0 8px 25px rgba(0,0,0,.3);
+}
+
+/* ================= POPUP ================= */
+
+.popup-overlay{
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.8);
+    z-index:5000;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:20px;
+}
+
+.popup{
+    width:100%;
+    max-width:510px;
+    background:white;
+    border-radius:16px;
+    padding:40px;
+    text-align:center;
+}
+
+.popup-icon{
+    width:65px;
+    height:65px;
+    background:#f5b400;
+    margin:0 auto 18px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-size:30px;
+    border-radius:10px;
+}
+
+.popup h2{
+    margin-bottom:12px;
+}
+
+.popup p{
+    color:#666;
+    font-size:14px;
+    margin-bottom:15px;
+}
+
+.popup a{
+    color:#a37400;
+    font-weight:bold;
+}
+
+.popup-close{
+    width:100%;
+    padding:13px;
+    background:#151515;
+    color:white;
+    border:0;
+    border-radius:5px;
+    margin-top:10px;
+    cursor:pointer;
+    font-weight:bold;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:900px){
+
+    nav{
+        display:none;
+    }
+
+    .stats-grid{
+        grid-template-columns:1fr;
+    }
+
+    .stat{
+        border-right:0;
+        border-bottom:1px solid rgba(0,0,0,.12);
+    }
+
+    .about-grid,
+    .dark-grid,
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .benefits{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+    }
+}
+
+@media(max-width:600px){
+
+    section{
+        padding:65px 0;
+    }
+
+    .hero{
+        min-height:580px;
+    }
+
+    .hero h1{
+        font-size:44px;
+    }
+
+    .section-title,
+    .dark-section h2,
+    .promo h2,
+    .cta h2{
+        font-size:32px;
+    }
+
+    .service-header{
+        display:block;
+    }
+
+    .services-grid{
+        grid-template-columns:1fr;
+    }
+
+    .project-points{
+        grid-template-columns:1fr;
+    }
+
+    .benefits{
+        grid-template-columns:1fr;
+    }
+
+    .promo{
+        padding:32px 22px;
+    }
+
+    .popup{
+        padding:30px 22px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= POPUP ================= -->
+
+<div class="popup-overlay" id="samplePopup">
+
+    <div class="popup">
+
+        <div class="popup-icon">🏗️</div>
+
+        <h2>SAMPLE WEBSITE CONCEPT</h2>
+
+        <p>
+            This is a sample website concept created for
+            <strong>Dempsey Cranes and Construction</strong>
+            by <strong>Technizen Solutions</strong>.
+        </p>
+
+        <p>
+            This website is a demonstration concept.
+            All rights reserved to Technizen Solutions only.
+        </p>
+
+        <p>
+            Want a website like this for your business?
+            <br>
+            <a href="https://technizen.com.au/promo" target="_blank">
+                technizen.com.au
+            </a>
+        </p>
+
+        <p>
+            WhatsApp:
+            <strong>+61 3 4236 1236</strong>
+        </p>
+
+        <button class="popup-close" onclick="closePopup()">
+            Continue to Website
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+    <div class="container navbar">
+
+        <div class="logo">
+
+            <div class="logo-mark">🏗</div>
+
+            <div>
+                <h2>Dempsey Cranes & Construction</h2>
+                <span>CRANE HIRE • CONSTRUCTION</span>
+            </div>
+
+        </div>
+
+        <nav>
+
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+
+            <a class="call-btn"
+               href="tel:+61427977812">
+                Call Now
+            </a>
+
+        </nav>
+
+    </div>
+
+</header>
+
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="container">
+
+        <div class="hero-content">
+
+            <div class="eyebrow">
+                RAVENSHOE • QUEENSLAND
+            </div>
+
+            <h1>
+                Lift With<br>
+                <span>Confidence.</span>
+            </h1>
+
+            <p>
+                Crane rental and construction services in Ravenshoe,
+                supporting projects with practical equipment and
+                professional service.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a class="btn btn-primary"
+                   href="tel:+61427977812">
+                    📞 Call Dempsey Cranes
+                </a>
+
+                <a class="btn btn-outline"
+                   href="#services">
+                    Our Services
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= STATS ================= -->
+
+<div class="stats">
+
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <strong>🏗 Crane Rental</strong>
+            <small>Equipment for construction requirements</small>
+        </div>
+
+        <div class="stat">
+            <strong>🔧 Construction</strong>
+            <small>Practical project support</small>
+        </div>
+
+        <div class="stat">
+            <strong>📍 Ravenshoe</strong>
+            <small>31 Carrick St, QLD 4888</small>
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= ABOUT ================= -->
+
+<section class="about" id="about">
+
+    <div class="container about-grid">
+
+        <div class="about-image">
+
+            <div class="image-label">
+                CRANES & CONSTRUCTION
+            </div>
+
+        </div>
+
+        <div>
+
+            <div class="section-tag">
+                About Dempsey
+            </div>
+
+            <h2 class="section-title">
+                Equipment and construction support for your next project.
+            </h2>
+
+            <p class="section-text">
+                Dempsey Cranes and Construction provides crane rental
+                and construction services from Ravenshoe, Queensland.
+            </p>
+
+            <p class="section-text" style="margin-top:18px;">
+                Whether you are planning construction work or require
+                lifting equipment, having the right equipment and
+                support can make a project run more efficiently.
+            </p>
+
+            <ul class="points">
+
+                <li>Crane rental services</li>
+                <li>Construction project support</li>
+                <li>Professional equipment approach</li>
+                <li>Local Ravenshoe service</li>
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= SERVICES ================= -->
+
+<section class="services" id="services">
+
+    <div class="container">
+
+        <div class="service-header">
+
+            <div>
+
+                <div class="section-tag">
+                    Our Services
+                </div>
+
+                <h2 class="section-title">
+                    Built Around Your Project
+                </h2>
+
+            </div>
+
+            <p class="section-text">
+                A focused range of crane and construction services
+                for residential, commercial and project requirements.
+            </p>
+
+        </div>
+
+
+        <div class="services-grid">
+
+            <div class="service">
+
+                <div class="service-icon">🏗️</div>
+
+                <h3>Crane Rental</h3>
+
+                <p>
+                    Crane rental solutions for projects requiring
+                    lifting equipment and additional site capability.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">⚙️</div>
+
+                <h3>Lifting Support</h3>
+
+                <p>
+                    Practical equipment support for construction and
+                    lifting requirements.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">🏠</div>
+
+                <h3>Construction Work</h3>
+
+                <p>
+                    Construction-related services and support for
+                    project requirements.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">🔩</div>
+
+                <h3>Site Requirements</h3>
+
+                <p>
+                    Equipment solutions designed around the needs
+                    of your construction project.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">🚧</div>
+
+                <h3>Project Support</h3>
+
+                <p>
+                    Practical assistance for projects where equipment
+                    and construction capability are required.
+                </p>
+
+            </div>
+
+
+            <div class="service">
+
+                <div class="service-icon">📐</div>
+
+                <h3>Project Enquiries</h3>
+
+                <p>
+                    Contact the team to discuss your crane or
+                    construction requirements.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= DARK SECTION ================= -->
+
+<section class="dark-section">
+
+    <div class="container dark-grid">
+
+        <div>
+
+            <div class="section-tag">
+                Why Work With Us
+            </div>
+
+            <h2>
+                The right equipment can make a big difference.
+            </h2>
+
+            <p>
+                Construction projects depend on suitable equipment,
+                careful planning and dependable support. Dempsey
+                Cranes and Construction is based in Ravenshoe and
+                provides crane rental and construction services.
+            </p>
+
+            <a class="btn btn-primary"
+               href="tel:+61427977812">
+                Discuss Your Project
+            </a>
+
+        </div>
+
+
+        <div class="project-points">
+
+            <div class="project-point">
+                <strong>01</strong>
+                Crane Rental
+            </div>
+
+            <div class="project-point">
+                <strong>02</strong>
+                Construction Support
+            </div>
+
+            <div class="project-point">
+                <strong>03</strong>
+                Local Service
+            </div>
+
+            <div class="project-point">
+                <strong>04</strong>
+                Project Enquiries
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= BUSINESS CTA ================= -->
+
+<section class="cta">
+
+    <div class="container">
+
+        <h2>Planning a Construction Project?</h2>
+
+        <p>
+            Talk to Dempsey Cranes and Construction about your
+            crane rental or construction requirements.
+        </p>
+
+        <a class="dark-btn"
+           href="tel:+61427977812">
+            📞 +61 427 977 812
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- ================= TECHNIZEN PROMO ================= -->
+
+<section class="technizen">
+
+    <div class="container">
+
+        <div class="promo">
+
+            <div class="ribbon">
+                WEBSITE OFFER
+            </div>
+
+            <div class="section-tag">
+                Technizen Solutions
+            </div>
+
+            <h2>
+                <span>LOVE THIS WEBSITE?</span>
+            </h2>
+
+            <div class="promo-sub">
+                We Can Build A Similar Or Even Better Website For You.
+            </div>
+
+            <p>
+                Give your business a professional online presence
+                with your own custom website and domain such as
+                <strong>yourbusiness.com.au</strong>.
+            </p>
+
+
+            <div class="price">
+
+                <small>SINGLE PAGE WEBSITE</small>
+
+                <div class="price-number">
+                    A$299
+                </div>
+
+                <small>
+                    Starting price for the first year
+                </small>
+
+                <div class="renewal">
+                    ✓ Renewal 60% OFF
+                </div>
+
+            </div>
+
+
+            <div class="benefits">
+
+                <div class="benefit">
+                    <strong>🌐 Own Domain</strong>
+                    yourbusiness.com.au
+                </div>
+
+                <div class="benefit">
+                    <strong>📱 Mobile Friendly</strong>
+                    Looks great on every device.
+                </div>
+
+                <div class="benefit">
+                    <strong>🔎 Online Visibility</strong>
+                    Help customers find your business.
+                </div>
+
+                <div class="benefit">
+                    <strong>🛡 Brand Protection</strong>
+                    Build your own online identity.
+                </div>
+
+                <div class="benefit">
+                    <strong>📞 More Enquiries</strong>
+                    Make contacting you easier.
+                </div>
+
+                <div class="benefit">
+                    <strong>🕐 24×7 Availability</strong>
+                    Your business stays visible online.
+                </div>
+
+                <div class="benefit">
+                    <strong>📈 Brand Awareness</strong>
+                    Promote your services.
+                </div>
+
+                <div class="benefit">
+                    <strong>⭐ Credibility</strong>
+                    Look more professional online.
+                </div>
+
+            </div>
+
+
+            <a class="btn btn-primary"
+               href="https://technizen.com.au/promo"
+               target="_blank">
+                Get Your Website
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= CONTACT ================= -->
+
+<section class="contact" id="contact">
+
+    <div class="container">
+
+        <div class="section-tag">
+            Contact Us
+        </div>
+
+        <h2 class="section-title">
+            Let's Discuss Your Project
+        </h2>
+
+
+        <div class="contact-grid">
+
+            <div class="contact-card">
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">📍</div>
+
+                    <div>
+                        <strong>Address</strong>
+
+                        <span>
+                            31 Carrick St,<br>
+                            Ravenshoe QLD 4888, Australia
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">📞</div>
+
+                    <div>
+                        <strong>Phone</strong>
+
+                        <span>
+                            <a href="tel:+61427977812">
+                                +61 427 977 812
+                            </a>
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <div class="contact-row">
+
+                    <div class="contact-icon">✉</div>
+
+                    <div>
+                        <strong>Email</strong>
+
+                        <span>
+                            <a href="mailto:admin@dempseycc.com.au">
+                                admin@dempseycc.com.au
+                            </a>
+                        </span>
+                    </div>
+
+                </div>
+
+
+                <!-- This form goes to Technizen, not the business -->
+
+                <form onsubmit="sendToTechnizen(event)">
+
+                    <input
+                        type="text"
+                        id="name"
+                        placeholder="Your Name"
+                        required
+                    >
+
+                    <input
+                        type="tel"
+                        id="phone"
+                        placeholder="Your Phone"
+                        required
+                    >
+
+                    <textarea
+                        id="message"
+                        placeholder="Tell us about your project..."
+                        required
+                    ></textarea>
+
+                    <button
+                        type="submit"
+                        class="btn btn-primary">
+                        Send Enquiry
+                    </button>
+
+                </form>
+
+            </div>
+
+
+            <!-- Google Maps -->
+
+            <iframe
+                class="map"
+                src="https://www.google.com/maps?q=Dempsey%20Cranes%20and%20Construction,%2031%20Carrick%20St,%20Ravenshoe%20QLD%204888,%20Australia&output=embed"
+                loading="lazy"
+                allowfullscreen>
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="container footer-grid">
+
+        <div class="footer-brand">
+
+            <h2>Dempsey Cranes & Construction</h2>
+
+            <p>
+                Crane rental and construction services based in
+                Ravenshoe, Queensland.
+            </p>
+
+        </div>
+
+
+        <div>
+
+            <h3>Quick Links</h3>
+
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </div>
+
+
+        <div>
+
+            <h3>Contact</h3>
+
+            <ul>
+                <li>31 Carrick St, Ravenshoe QLD 4888</li>
+                <li>+61 427 977 812</li>
+                <li>admin@dempseycc.com.au</li>
+            </ul>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        This sample website was developed by
+        <a href="https://technizen.in/">Technizen Solutions</a>.
+
+        <br><br>
+
+        Want a website like this for your business?
+        Contact Technizen Solutions.
+
+        <br><br>
+
+        © 2026 Technizen Solutions · Sample Website Concept
+
+    </div>
+
+</footer>
+
+
+<!-- ================= TECHNIZEN WHATSAPP ================= -->
+
+<a
+    class="whatsapp"
+    href="https://wa.me/61342361236"
+    target="_blank"
+    title="Contact Technizen Solutions">
+    💬
+</a>
+
+
+<script>
+
+/* ================= POPUP ================= */
+
+function closePopup(){
+    document.getElementById("samplePopup").style.display="none";
+}
+
+
+/* ================= TECHNIZEN WHATSAPP ================= */
+
+function sendToTechnizen(event){
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("name").value;
+
+    const phone =
+        document.getElementById("phone").value;
+
+    const message =
+        document.getElementById("message").value;
+
+    const text =
+        "Hello Technizen Solutions,%0A%0A" +
+        "I am interested in a website like the sample website.%0A%0A" +
+        "Name: " + encodeURIComponent(name) +
+        "%0APhone: " + encodeURIComponent(phone) +
+        "%0AProject: " + encodeURIComponent(message);
+
+    window.open(
+        "https://wa.me/61342361236?text=" + text,
+        "_blank"
+    );
+}
+
+</script>
+
+</body>
+</html>
